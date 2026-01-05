@@ -1,0 +1,10 @@
+Design Splitwise.
+
+You have to build the core logic for expense split app’s backend.
+A user should be able to add expenses between different users.
+Supporting different split types: EQUAL, EXACT, PERCENTAGE.
+The ability to show the net balance (+ve or -ve) for a particular user.
+
+EQUAL - equally among all participants,
+EXACT - 45/- to u1, 55/- to u2 etc,
+PERCENT 30% u1, 40% u2 etc -> amount and a percentage for each user. If amount is 100 rs, 30% u1, 40% u2 -> 30  rs owed by u1 and 40rs U2.
